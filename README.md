@@ -29,4 +29,4 @@ Update profile, social placeholders, and content in `src/data/portfolio.ts`.
 
 Update `site.canonicalUrl` when the live domain is ready.
 
-Replace `public/Kundan_Kumar_Resume.pdf` with a designed resume if needed.
+Replace `public/Kundan_Kumar_Resume_Final.docx` with an updated resume if needed.

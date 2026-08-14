@@ -4,7 +4,7 @@ export const site = {
   description:
     'Portfolio of Kundan Kumar, an SDET specializing in backend/API automation, microservices testing, Java, Rest Assured, Selenium, and quality engineering.',
   canonicalUrl: 'https://kundankumar.dev/',
-  resumeUrl: '/Kundan_Kumar_Resume.pdf',
+  resumeUrl: '/Kundan_Kumar_Resume_Final.docx',
 } as const
 
 export const profile = {
