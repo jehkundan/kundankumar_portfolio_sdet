@@ -51,7 +51,7 @@ export default function App() {
       <div className="noise-overlay" />
       <MouseGlow />
       <Navbar />
-      <main>
+      <main className="relative z-0">
         <Hero />
         <Suspense fallback={<SectionFallback />}>
           <About />

@@ -77,6 +77,18 @@ body {
   -webkit-backdrop-filter: blur(18px);
 }
 
+.mobile-menu-backdrop {
+  background: rgba(0, 0, 0, 0.48);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.mobile-menu-panel {
+  background: rgb(8 13 23 / 0.92);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
 .scrollbar-none {
   scrollbar-width: none;
 }
