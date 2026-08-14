@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#07090f"/>
+  <circle cx="980" cy="120" r="220" fill="#38bdf8" fill-opacity="0.12"/>
+  <circle cx="180" cy="520" r="180" fill="#818cf8" fill-opacity="0.12"/>
+  <text x="80" y="250" font-family="Outfit, Arial, sans-serif" font-size="64" font-weight="600" fill="#ffffff">Kundan Kumar</text>
+  <text x="80" y="320" font-family="Outfit, Arial, sans-serif" font-size="32" fill="#7dd3fc">SDET | Backend &amp; API Automation Engineer</text>
+  <text x="80" y="390" font-family="IBM Plex Mono, monospace" font-size="20" fill="#94a3b8">API Automation · Microservices · Quality Engineering</text>
+</svg>
