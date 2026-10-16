@@ -79,7 +79,7 @@ export const experience = [
     id: 'dtdl',
     company: 'Deutsche Telekom Digital Labs',
     role: 'SDET 1',
-    period: 'Oct 2024 – Present',
+    period: 'Oct 2025 – Present',
     current: true,
     description:
       'Working on TMUS backend microservices supporting home Wi-Fi capabilities and router-management platforms.',
@@ -143,7 +143,7 @@ export const experience = [
     id: 'apple',
     company: 'Apple — Freelance',
     role: 'QA Engineer — UI & Globalization Testing',
-    period: 'Aug 2024 – Oct 2024',
+    period: 'Aug 2025 – Oct 2025',
     current: false,
     description: 'UI, visual, and globalization validation across Apple platforms.',
     highlights: [
